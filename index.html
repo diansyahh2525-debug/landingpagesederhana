@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starzs Brand</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="lookbook.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600&family=Bungee&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <a href="#home" class="logo">
+      <img src="images/logo2.png" alt="Brand Logo">
+    </a>
+
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#service">Service</a>
+      <a href="#contact">Contact</a>
+      <button class="btnLogin-popup">Login</button>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="section home">
+    <div class="home-container">
+      <h1>Welcome to Starzs Brand</h1>
+      <p>Streetwear & Modern Fashion Collection</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-brand section">
+    <div class="about-container">
+      <div class="about-text">
+        <h2>About Our Brand</h2>
+        <p>
+          Inspired by street culture, music, and modern urban life,
+          our brand creates utilitarian outfits that are both functional and stylish.
+        </p>
+        <p>
+          We believe fashion is more than clothing — it’s identity and self-expression.
+          With quality materials, minimalist details, and a fresh modern touch,
+          our collection defines today’s streetwear style.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="images/Y2koutfit.jpg" alt="Y2koutfit">
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook / Gallery Section -->
+  <section id="lookbook" class="section lookbook">
+    <div class="lookbook-container">
+      <h2>LOOKBOOK</h2>
+      <p>Street Style & Urban Fashion Gallery</p>
+
+      <!-- Filter buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="hoodie">HOODIES</button>
+        <button class="filter-btn" data-filter="tshirt">T-SHIRTS</button>
+        <button class="filter-btn" data-filter="pants">PANTS</button>
+        <button class="filter-btn" data-filter="outfit">OUTFITS</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid">
+        <!-- Semua gambar diarahkan ke folder images -->
+        <div class="gallery-item" data-category="hoodie">
+          <div class="gallery-image">
+            <img src="images/lookbook1.jpg" alt="Hoodie Style">
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <h3>URBAN HOODIE</h3>
+                <p>STARZS ORIGINALS</p>
+                <button class="view-btn"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="tshirt">
+          <div class="gallery-image">
+            <img src="images/lookbook2.jpg" alt="T-Shirt Style">
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <h3>GRAPHIC TEE</h3>
+                <p>STARZS ORIGINALS</p>
+                <button class="view-btn"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="pants">
+          <div class="gallery-image">
+            <img src="images/lookbook3.jpg" alt="Pants Style">
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <h3>TRACK PANTS</h3>
+                <p>STARZS ORIGINALS</p>
+                <button class="view-btn"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="outfit">
+          <div class="gallery-image">
+            <img src="images/lookbook4.jpg" alt="Complete Outfit">
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <h3>COMPLETE LOOK</h3>
+                <p>STARZS ORIGINALS</p>
+                <button class="view-btn"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="hoodie">
+          <div class="gallery-image">
+            <img src="images/lookbook5.jpg" alt="Hoodie Collection">
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <h3>BOXY HOODIE</h3>
+                <p>STARZS ORIGINALS</p>
+                <button class="view-btn"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="tshirt">
+          <div class="gallery-image">
+            <img src="images/lookbook6.jpg" alt="T-Shirt Collection">
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <h3>OVERSIZED TEE</h3>
+                <p>STARZS ORIGINALS</p>
+                <button class="view-btn"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="outfit">
+          <div class="gallery-image">
+            <img src="images/lookbook7.jpg" alt="Street Style">
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <h3>STREET STYLE</h3>
+                <p>STARZS ORIGINALS</p>
+                <button class="view-btn"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="pants">
+          <div class="gallery-image">
+            <img src="images/lookbook8.jpg" alt="Cargo Pants">
+            <div class="gallery-overlay">
+              <div class="overlay-content">
+                <h3>CARGO PANTS</h3>
+                <p>STARZS ORIGINALS</p>
+                <button class="view-btn"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="imageModal">
+      <span class="close-modal">&times;</span>
+      <img class="modal-content" id="modalImage">
+      <div class="modal-info">
+        <h3 id="modalTitle">PRODUCT NAME</h3>
+        <p id="modalSubtitle">STARZS ORIGINALS</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section class="catalog" id="catalog">
+    <h2>Our Catalog</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/Y2koutfit.jpg" alt="Hoodie">
+        <h3>HOODIE BOXY CUT</h3>
+        <p>STARZS ORIGINALS</p>
+        <span class="price">$35.00</span>
+        <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/produk2.jpg" alt="Adidas Sneakers">
+        <h3>Graphic T-shirt</h3>
+        <p>Starzs Originals</p>
+        <span class="price">$89.00</span>
+        <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/produk3.jpg" alt="Track Jacket">
+        <h3>Track Pants</h3>
+        <p>Starzs Originals</p>
+        <span class="price">$65.00</span>
+        <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/produk4.jpg" alt="Graphic Tee">
+        <h3>Sweater Boxy Cut</h3>
+        <p>Starzs Originals</p>
+        <span class="price">$29.00</span>
+        <button class="add-cart"><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Section -->
+  <section id="service" class="section service">
+    <div class="service-container">
+      <h2>Our Services</h2>
+      <p>Kami menyediakan streetwear dengan kualitas premium, desain modern, dan limited edition.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="contact-container">
+      <h2>Contact Us</h2>
+      <p>Email: starzsbrand@gmail.com</p>
+      <p>Instagram: @allstarzsbrand</p>
+    </div>
+  </section>
+
+  <script>
+    // Highlight menu saat scroll
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("header nav a");
+
+    window.onscroll = () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        const sectionHeight = section.clientHeight;
+        if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+          current = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href").includes(current)) {
+          link.classList.add("active");
+        }
+      });
+    };
+  </script>
+
+  <script>
+    // Smooth scroll untuk link navbar
+    document.querySelectorAll('header nav a').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href').substring(1);
+        const targetSection = document.getElementById(targetId);
+        window.scrollTo({
+          top: targetSection.offsetTop - 80,
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
